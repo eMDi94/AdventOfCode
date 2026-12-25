@@ -1,13 +1,13 @@
-package aoc.day10
+package aoc26.day10
 
-import aoc.day10.Region.*
+import aoc26.day10.Region.*
 import scala.annotation.tailrec
 import scala.util.Using
 import scala.io.Source
 import scala.collection.immutable.SortedMap
 
 @main def part1(): Unit =
-  val regions = parseFile("day10/input.txt")
+  val regions = parseFile("aoc26/day10/input.txt")
   val result = regions
     .map: region =>
       region.robots.toSeq.map(region.robotDistance(_).toLong).sum
@@ -15,7 +15,7 @@ import scala.collection.immutable.SortedMap
   println(s"The result of part 1 is $result")
 
 @main def part2(): Unit =
-  val regions = parseFile("day10/input.txt")
+  val regions = parseFile("aoc26/day10/input.txt")
   val result = regions
     .map(_.fewestBroadcastInstructions.map(_.toLong))
     .foldLeft(Option(1L)): (product, instructions) =>

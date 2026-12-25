@@ -1,4 +1,4 @@
-package aoc.day7
+package aoc26.day7
 
 import scala.util.Using
 import scala.io.Source
@@ -7,7 +7,7 @@ import scala.util.Failure
 import scala.util.Success
 
 @main def solution(): Unit =
-  parseFile("day7/input.txt") match
+  parseFile("aoc26/day7/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(equations) =>

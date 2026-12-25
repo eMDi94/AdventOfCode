@@ -1,4 +1,4 @@
-package aoc.day2
+package aoc26.day2
 
 import scala.io.Source
 import scala.util.Using
@@ -10,7 +10,7 @@ import scala.util.Failure
 @main def part1(): Unit =
   val travel = Travel(waypointsOrder.toList)
 
-  readInstructions("day2/input.txt") match
+  readInstructions("aoc26/day2/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(instructions) =>
@@ -21,7 +21,7 @@ import scala.util.Failure
   val travel = Travel(waypointsOrder.toList)
 
   val result = for
-    instructions <- readInstructions("day2/input.txt")
+    instructions <- readInstructions("aoc26/day2/input.txt")
     result <- travel.followLongestInstructions(instructions, Waypoint.Red)
   yield result
 

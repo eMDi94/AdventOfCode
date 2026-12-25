@@ -1,4 +1,4 @@
-package aoc.day4
+package aoc26.day4
 
 import scala.util.Try
 import scala.util.Failure
@@ -9,7 +9,7 @@ import scala.annotation.tailrec
 
 @main def part1(): Unit =
   val instructionsList = for
-    incompleteBarcodes <- readFile("day4/input.txt")
+    incompleteBarcodes <- readFile("aoc26/day4/input.txt")
     results <- incompleteBarcodes.map(minimumSequence).sequence
   yield results
 
@@ -22,7 +22,7 @@ import scala.annotation.tailrec
 
 @main def part2(): Unit =
   val instructionList = for
-    incompleteBarcodes <- readFile("day4/input.txt")
+    incompleteBarcodes <- readFile("aoc26/day4/input.txt")
     singleBarcode = incompleteBarcodes.flatMap(identity)
     result <- minimumSequence(singleBarcode)
   yield result

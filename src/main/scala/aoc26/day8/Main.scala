@@ -1,4 +1,4 @@
-package aoc.day8
+package aoc26.day8
 
 import scala.util.Using
 import scala.io.Source
@@ -8,7 +8,7 @@ import scala.util.Failure
 import scala.annotation.tailrec
 
 @main def part1(): Unit =
-  parseFile("day8/input.txt") match
+  parseFile("aoc26/day8/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(input) =>
@@ -33,7 +33,7 @@ import scala.annotation.tailrec
         case None        => println("Result cannot be computed")
 
 @main def part2(): Unit =
-  parseFile("day8/input.txt") match
+  parseFile("aoc26/day8/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(input) =>

@@ -1,4 +1,4 @@
-package aoc.day1
+package aoc26.day1
 
 import scala.io.Source
 import scala.util.Try
@@ -8,7 +8,7 @@ import scala.annotation.tailrec
 import scala.util.Using
 
 @main def part1(): Unit =
-  val board = IdBoard.fromFile("day1/input.txt")
+  val board = IdBoard.fromFile("aoc26/day1/input.txt")
 
   board match
     case Failure(exception) =>
@@ -18,7 +18,7 @@ import scala.util.Using
       println(s"The result for part 1 is $mul")
 
 @main def part2(): Unit =
-  val board = IdBoard.fromFile("day1/input.txt")
+  val board = IdBoard.fromFile("aoc26/day1/input.txt")
 
   board match
     case Failure(exception) =>

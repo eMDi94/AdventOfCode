@@ -1,15 +1,15 @@
-package aoc.day3
+package aoc26.day3
 
 import scala.util.Using
 import scala.io.Source
 
 @main def part1(): Unit =
-  val forest = Forest.fromFile("day3/input.txt")
+  val forest = Forest.fromFile("aoc26/day3/input.txt")
   val result = forest.squares
   println(s"The result of part 1 is $result")
 
 @main def part2(): Unit =
-  val forest = Forest.fromFile("day3/input.txt")
+  val forest = Forest.fromFile("aoc26/day3/input.txt")
   val result = forest.everyRotationSquares
   println(s"The result of part 2 is $result")
 

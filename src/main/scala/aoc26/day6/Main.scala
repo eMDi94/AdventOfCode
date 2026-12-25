@@ -1,4 +1,4 @@
-package aoc.day6
+package aoc26.day6
 
 import scala.util.Using
 import scala.io.Source
@@ -8,7 +8,7 @@ import scala.util.Failure
 import scala.annotation.tailrec
 
 @main def part1(): Unit =
-  parseFile("day6/input.txt") match
+  parseFile("aoc26/day6/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(system) =>
@@ -16,7 +16,7 @@ import scala.annotation.tailrec
       println(s"The result of part 1 is $center")
 
 @main def part2(): Unit =
-  parseFile("day6/input.txt").flatMap(
+  parseFile("aoc26/day6/input.txt").flatMap(
     _.placement((47, 30), (29, 59), (56, 35))
   ) match
     case Failure(exception) =>

@@ -1,6 +1,6 @@
-package aoc.day12
+package aoc26.day12
 
-import aoc.day12.Room.space
+import aoc26.day12.Room.space
 import scala.annotation.tailrec
 import scala.collection.mutable
 import scala.util.Using
@@ -10,7 +10,7 @@ import scala.util.Success
 import scala.util.Failure
 
 @main def part1(): Unit =
-  parseFile("day12/input.txt") match
+  parseFile("aoc26/day12/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(workshop) =>

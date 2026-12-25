@@ -1,18 +1,18 @@
-package aoc.day9
+package aoc26.day9
 
-import aoc.day9.Mainboard.tiles
-import aoc.day9.Mainboard.directionToPoint
-import aoc.day9.Mainboard.damagedTile
-import aoc.day9.Mainboard.pointToDirection
-import aoc.day9.Mainboard.tracesToChar
+import aoc26.day9.Mainboard.tiles
+import aoc26.day9.Mainboard.directionToPoint
+import aoc26.day9.Mainboard.damagedTile
+import aoc26.day9.Mainboard.pointToDirection
+import aoc26.day9.Mainboard.tracesToChar
 import scala.util.Using
 import scala.io.Source
-import aoc.day9.Mainboard.unprintableTiles
-import aoc.day9.Mainboard.obstructionTile
+import aoc26.day9.Mainboard.unprintableTiles
+import aoc26.day9.Mainboard.obstructionTile
 import scala.annotation.tailrec
 
 @main def part1(): Unit =
-  val mainboard = parseFile("day9/input.txt")
+  val mainboard = parseFile("aoc26/day9/input.txt")
   val result = Iterator
     .iterate((mainboard, true))(_._1.refine)
     .find(!_._2)
@@ -26,7 +26,7 @@ import scala.annotation.tailrec
       println("No mainboard could be found")
 
 @main def part2(): Unit =
-  val mainboard = parseFile("day9/input.txt")
+  val mainboard = parseFile("aoc26/day9/input.txt")
   val result = Iterator
     .iterate((mainboard, true))(_._1.refineSingleLoop)
     .find(!_._2)

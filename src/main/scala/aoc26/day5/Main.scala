@@ -1,4 +1,4 @@
-package aoc.day5
+package aoc26.day5
 
 import scala.util.Try
 import scala.util.Success
@@ -7,7 +7,7 @@ import scala.util.Using
 import scala.io.Source
 
 @main def part1(): Unit =
-  readFile("day5/input.txt") match
+  readFile("aoc26/day5/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(instructions) =>
@@ -23,7 +23,7 @@ import scala.io.Source
       println(s"The result of part 1 is ${result}")
 
 @main def part2(): Unit =
-  readFile("day5/input.txt") match
+  readFile("aoc26/day5/input.txt") match
     case Failure(exception) =>
       println(exception.getMessage())
     case Success(instructions) =>

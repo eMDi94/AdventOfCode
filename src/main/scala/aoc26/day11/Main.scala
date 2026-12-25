@@ -1,17 +1,17 @@
-package aoc.day11
+package aoc26.day11
 
 import scala.util.Using
 import scala.io.Source
 
 @main def part1(): Unit =
-  val operations = parseFile("day11/input.txt")
+  val operations = parseFile("aoc26/day11/input.txt")
   val result = operations.foldLeft(2026L)((accumulator, operation) =>
     operation.forward(accumulator)
   )
   println(s"The result of part 1 is ${result}")
 
 @main def part2(): Unit =
-  val operations = parseFile("day11/input.txt")
+  val operations = parseFile("aoc26/day11/input.txt")
   val everyId = Seq(Piece(-Piece.Infinity, Piece.Infinity, 1L))
   val pieces = operations.foldLeft(everyId): (pieces, operation) =>
     Piece.merge(pieces.flatMap(operation.forward))
